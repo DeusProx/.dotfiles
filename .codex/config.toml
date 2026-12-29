@@ -1,0 +1,9 @@
+# INFO: Fuck your tracking bullshit
+[analytics]
+enabled = false
+
+[otel]
+exporter = "none"
+trace_exporter = "none"
+metrics_exporter = "none"
+
