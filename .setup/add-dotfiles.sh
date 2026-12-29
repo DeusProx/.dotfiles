@@ -197,7 +197,8 @@ PKG_SYSTEM=(
 PKG_AI=(
   ollama
   ollama-rocm
-  claude-code
+  openai-codex
+  # claude-code # INFO: Removed since we do not use it currently and because of the spyware allegations
 )
 
 PKG_VIRT=(
